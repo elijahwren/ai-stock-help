@@ -30,7 +30,7 @@ This project is for learning purposes only and is **not financial advice**.
 
 ---
 
-## 🚀 How It Works
+## How It Works
 
 1. **Data Collection**
    - Historical stock data is fetched using `yfinance`
@@ -55,16 +55,17 @@ This project is for learning purposes only and is **not financial advice**.
 
 ---
 
-## ▶️ How to Run the Project
+## How to Run the Project
 
 ### Clone Repo
-
+```
 git clone https://github.com/elijahwren/ai-stock-help.git
 cd ai-stock-help
-
-### 1️⃣ Install Dependencies
+```
+### Install Dependencies
 Make sure you have `uv` installed:
 
 ```bash
 uv sync
 python main.py
+
